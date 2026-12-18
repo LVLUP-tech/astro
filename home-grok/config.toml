@@ -1,0 +1,19 @@
+# Merge into ~/.grok/config.toml on Mark's machine (keep existing keys).
+[models]
+default = "local-mech"
+
+[model.local-mech]
+model = "qwen3.8:27b-q4_K_M"      # or "qwen2.5-coder:14b" on smaller GPUs
+base_url = "http://localhost:11434/v1"
+name = "Local Qwen3.8 27B (Ollama)"
+api_backend = "chat_completions"
+api_key = "ollama"
+context_window = 32768
+
+[model.local-mech-vllm]
+model = "Qwen/Qwen3.8-27B"
+base_url = "http://localhost:8000/v1"
+name = "Local Qwen3.8 27B (vLLM)"
+api_backend = "chat_completions"
+api_key = "dummy"
+context_window = 32768

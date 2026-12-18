@@ -1,0 +1,8 @@
+---
+description: Clean-context, tiered test runs
+alwaysApply: true
+---
+Start each autonomous test run in a new chat. Use only the task spec and the checkpoint path given in the prompt.
+Delegate file reads, test runs and scaffolding to mech-worker.
+Call final-verifier exactly once, at the end.
+Stop after 15 tool calls, write state to the checkpoint, and report.
